@@ -1,0 +1,50 @@
+{
+  "name": "كلماتي — تعلّم العربية",
+  "short_name": "كلماتي",
+  "description": "رحلة عربية ممتعة للأطفال والمبتدئين: استماع، نطق، قراءة، كتابة ولعب.",
+  "lang": "ar",
+  "dir": "rtl",
+  "id": "./",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#fffaf0",
+  "theme_color": "#087f83",
+  "categories": ["education", "kids"],
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "تابع التعلّم",
+      "short_name": "تعلّم",
+      "url": "./?view=learn",
+      "icons": [{ "src": "./assets/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "مراجعة كلماتي",
+      "short_name": "مكتبتي",
+      "url": "./?view=library",
+      "icons": [{ "src": "./assets/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

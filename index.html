@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#087f83" />
+    <meta name="description" content="كلماتي — رحلة عربية ممتعة للأطفال والمبتدئين: استماع، نطق، قراءة، كتابة ولعب." />
+    <meta name="color-scheme" content="light" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="كلماتي" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./assets/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./assets/icons/icon-180.png" />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>كلماتي — العربية تبدأ بكلمة</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">انتقل إلى المحتوى</a>
+
+    <div class="page-bg" aria-hidden="true">
+      <span class="bg-shape bg-shape--one"></span>
+      <span class="bg-shape bg-shape--two"></span>
+      <span class="bg-shape bg-shape--three"></span>
+    </div>
+
+    <div id="app" class="app-layout">
+      <aside class="side-rail" aria-label="التنقل الرئيسي">
+        <button class="brand-mark" type="button" data-route="home" aria-label="العودة إلى الرئيسية">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="brand-word">كلماتي</span>
+        </button>
+        <div id="side-nav" class="side-nav"></div>
+        <button class="side-profile" type="button" data-route="more" aria-label="الملف الشخصي">
+          <img src="./assets/icons/icon-192.png" alt="" />
+          <span id="side-profile-name">متعلّم صغير</span>
+        </button>
+      </aside>
+
+      <div class="app-shell">
+        <header class="topbar">
+          <button class="mobile-brand" type="button" data-route="home" aria-label="كلماتي — الرئيسية">
+            <span class="mobile-brand__shape" aria-hidden="true"><i></i></span>
+            <span>كلماتي</span>
+          </button>
+
+          <div class="topbar__actions">
+            <button class="status-pill status-pill--streak" type="button" data-route="achievements" aria-label="أيام التعلّم المتتالية">
+              <span aria-hidden="true">🔥</span>
+              <b id="streak-count">٤</b>
+            </button>
+            <button class="status-pill status-pill--stars" type="button" data-route="achievements" aria-label="عدد النجوم">
+              <span aria-hidden="true">★</span>
+              <b id="stars-count">١٨</b>
+            </button>
+            <button class="avatar-button" type="button" data-route="more" aria-label="افتح ملفي">
+              <img src="./assets/icons/icon-192.png" alt="" />
+            </button>
+          </div>
+        </header>
+
+        <main id="main-content" class="main-content" tabindex="-1"></main>
+      </div>
+
+      <nav id="bottom-nav" class="bottom-nav" aria-label="التنقل الرئيسي"></nav>
+    </div>
+
+    <div id="modal-root"></div>
+    <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+    <div id="offline-badge" class="offline-badge" hidden>أنت غير متصل — المحتوى المحفوظ يعمل الآن</div>
+
+    <noscript>
+      <div class="noscript-message">يحتاج تطبيق كلماتي إلى تفعيل JavaScript ليعمل.</div>
+    </noscript>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
